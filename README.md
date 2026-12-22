@@ -7,7 +7,7 @@
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&duration=5000&pause=1000&color=C9D1D9&center=true&vCenter=true&width=600&height=45&lines=Gustavo+Mello"/>
   <br>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=5000&pause=1000&color=8B949E&center=true&vCenter=true&width=600&height=30&lines=Computer+Science+Student"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=5000&pause=1000&color=8B949E&center=true&vCenter=true&width=600&height=30&lines=Computer+Science"/>
 </div>
 
 <br>
