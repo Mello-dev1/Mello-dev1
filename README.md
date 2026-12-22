@@ -29,6 +29,8 @@
   </picture>
 </div>
 
+<br>
+
 <!-- footer -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=90&color=0:0D1117,50:161B22,100:21262D"/>
