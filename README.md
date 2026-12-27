@@ -5,9 +5,7 @@
 
 <!-- name + role -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&duration=5000&pause=1000&color=C9D1D9&center=true&vCenter=true&width=600&height=45&lines=Gustavo+Mello"/>
-  <br>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=5000&pause=1000&color=8B949E&center=true&vCenter=true&width=600&height=30&lines=Computer+Science"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=C9D1D9&background=0D1117&center=true&vCenter=true&width=420&height=40&lines=%24+echo+%22Bem-vindo%21%22" alt="$ echo &quot;Bem-vindo!&quot;" />
 </div>
 
 <br>
